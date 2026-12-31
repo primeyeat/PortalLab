@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C6AAFD838ED292C6ADEFE3F /* DeckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7667A6283B5A7D8E933B976B /* DeckLink.swift */; };
+		1DA9026AD893D39CD751D98E /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B12D98789D09351198388E2 /* App.swift */; };
+		3F458CF62C29CA5A07EDCAF4 /* Play.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3737511595855372768C1338 /* Play.swift */; };
+		5EF27DB38659EE9690B6EE61 /* index.json in Resources */ = {isa = PBXBuildFile; fileRef = C01697F78A167801249C411F /* index.json */; };
+		6F71A94F06D3B95C0226BF6C /* VillainScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28D3CFD4FA68D8FDCF86C8D /* VillainScan.swift */; };
+		7295E2A3602C6F371A780735 /* FigureDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF96775F9D030C029468332A /* FigureDetails.swift */; };
+		B30CEC8A5F8817F7E7A91154 /* PairCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7B60806C92FD2509D72AEB /* PairCamera.swift */; };
+		B30EA9F46AC312E0165C24EC /* PairArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F8CC4AA10B5E5A51B2ACE7 /* PairArt.swift */; };
+		C3C5A58EA808ECA7E53BBB52 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5250F7C67A80695E8FCE7AF3 /* Theme.swift */; };
+		D1A390141CE17C19550837D5 /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E7C4220839875BBA4F07231 /* Artwork.swift */; };
+		D9AE263270164011A71B2535 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C54C90E8B3595FBD8E9282D /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3681F02E443A7EB92E1BA4B9 /* PortalLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PortalLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3737511595855372768C1338 /* Play.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Play.swift; sourceTree = "<group>"; };
+		5250F7C67A80695E8FCE7AF3 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		5E7C4220839875BBA4F07231 /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		67F8CC4AA10B5E5A51B2ACE7 /* PairArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairArt.swift; sourceTree = "<group>"; };
+		7667A6283B5A7D8E933B976B /* DeckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckLink.swift; sourceTree = "<group>"; };
+		7C54C90E8B3595FBD8E9282D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8C7B60806C92FD2509D72AEB /* PairCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairCamera.swift; sourceTree = "<group>"; };
+		9B12D98789D09351198388E2 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AF96775F9D030C029468332A /* FigureDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FigureDetails.swift; sourceTree = "<group>"; };
+		AFE2656EA79D5C875AA78E81 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C01697F78A167801249C411F /* index.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = index.json; sourceTree = "<group>"; };
+		E28D3CFD4FA68D8FDCF86C8D /* VillainScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VillainScan.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		080533825478A6EF2B045B60 /* Phone */ = {
+			isa = PBXGroup;
+			children = (
+				9B12D98789D09351198388E2 /* App.swift */,
+				5E7C4220839875BBA4F07231 /* Artwork.swift */,
+				7C54C90E8B3595FBD8E9282D /* Assets.xcassets */,
+				7667A6283B5A7D8E933B976B /* DeckLink.swift */,
+				AF96775F9D030C029468332A /* FigureDetails.swift */,
+				AFE2656EA79D5C875AA78E81 /* Info.plist */,
+				67F8CC4AA10B5E5A51B2ACE7 /* PairArt.swift */,
+				8C7B60806C92FD2509D72AEB /* PairCamera.swift */,
+				3737511595855372768C1338 /* Play.swift */,
+				5250F7C67A80695E8FCE7AF3 /* Theme.swift */,
+				E28D3CFD4FA68D8FDCF86C8D /* VillainScan.swift */,
+			);
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		38FA28E8091395444F079929 /* Deck */ = {
+			isa = PBXGroup;
+			children = (
+				D059F4F954D6A8EA1CC6E2D7 /* PortalLab */,
+			);
+			path = Deck;
+			sourceTree = "<group>";
+		};
+		6B1DF93DCC96248660AF334B /* Portal-Lab-Source */ = {
+			isa = PBXGroup;
+			children = (
+				38FA28E8091395444F079929 /* Deck */,
+			);
+			name = "Portal-Lab-Source";
+			path = ..;
+			sourceTree = "<group>";
+		};
+		92BCF4CB332489B8C6D4B96C /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				C01697F78A167801249C411F /* index.json */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		CE65E2B56DFA97E43675B0BE = {
+			isa = PBXGroup;
+			children = (
+				080533825478A6EF2B045B60 /* Phone */,
+				6B1DF93DCC96248660AF334B /* Portal-Lab-Source */,
+				F138173AE7CEA47C4A4C7520 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D059F4F954D6A8EA1CC6E2D7 /* PortalLab */ = {
+			isa = PBXGroup;
+			children = (
+				92BCF4CB332489B8C6D4B96C /* assets */,
+			);
+			path = PortalLab;
+			sourceTree = "<group>";
+		};
+		F138173AE7CEA47C4A4C7520 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3681F02E443A7EB92E1BA4B9 /* PortalLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A4897609CC274411BE3A1298 /* PortalLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D3B1FBC3CB1526133E32264 /* Build configuration list for PBXNativeTarget "PortalLab" */;
+			buildPhases = (
+				6DF7A20695492FB5485933B0 /* Sources */,
+				9087DA7D46E6D43D5A0B68F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PortalLab;
+			packageProductDependencies = (
+			);
+			productName = PortalLab;
+			productReference = 3681F02E443A7EB92E1BA4B9 /* PortalLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A95C5E26B6B920DB25B6BA3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A4897609CC274411BE3A1298 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 98B2AD224315C2334F17BC84 /* Build configuration list for PBXProject "PortalLab" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE65E2B56DFA97E43675B0BE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F138173AE7CEA47C4A4C7520 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A4897609CC274411BE3A1298 /* PortalLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9087DA7D46E6D43D5A0B68F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9AE263270164011A71B2535 /* Assets.xcassets in Resources */,
+				5EF27DB38659EE9690B6EE61 /* index.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6DF7A20695492FB5485933B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DA9026AD893D39CD751D98E /* App.swift in Sources */,
+				D1A390141CE17C19550837D5 /* Artwork.swift in Sources */,
+				1C6AAFD838ED292C6ADEFE3F /* DeckLink.swift in Sources */,
+				7295E2A3602C6F371A780735 /* FigureDetails.swift in Sources */,
+				B30EA9F46AC312E0165C24EC /* PairArt.swift in Sources */,
+				B30CEC8A5F8817F7E7A91154 /* PairCamera.swift in Sources */,
+				3F458CF62C29CA5A07EDCAF4 /* Play.swift in Sources */,
+				C3C5A58EA808ECA7E53BBB52 /* Theme.swift in Sources */,
+				6F71A94F06D3B95C0226BF6C /* VillainScan.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10603AAD4DBA3B0474BA2C62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Phone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.PortalLabRemote;
+				PRODUCT_NAME = PortalLab;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4A981A3C2D4C22BC202B2EAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 11;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4BAC5CBF01CA60CDD496641E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 11;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CF8615056B62788D70836937 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Phone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.PortalLabRemote;
+				PRODUCT_NAME = PortalLab;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D3B1FBC3CB1526133E32264 /* Build configuration list for PBXNativeTarget "PortalLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10603AAD4DBA3B0474BA2C62 /* Debug */,
+				CF8615056B62788D70836937 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		98B2AD224315C2334F17BC84 /* Build configuration list for PBXProject "PortalLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BAC5CBF01CA60CDD496641E /* Debug */,
+				4A981A3C2D4C22BC202B2EAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A95C5E26B6B920DB25B6BA3 /* Project object */;
+}

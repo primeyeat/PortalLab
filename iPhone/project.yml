@@ -1,0 +1,52 @@
+name: PortalLab
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "11"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  PortalLab:
+    type: application
+    platform: iOS
+    sources:
+      - path: Phone
+      - path: ../Deck/PortalLab/assets/index.json
+        type: file
+        buildPhase: resources
+    settings:
+      base:
+
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.PortalLabRemote
+        PRODUCT_NAME: PortalLab
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+    info:
+      path: Phone/Info.plist
+      properties:
+        CFBundleDisplayName: Portal Lab
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Dark
+        NSCameraUsageDescription: Scan your Deck’s one-time pairing code or a villain’s name on the TV.
+        NSLocalNetworkUsageDescription: Connect to your paired Steam Deck to view the library and switch figures during play.
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+schemes:
+  PortalLab:
+    build:
+      targets:
+        PortalLab: all
+    run:
+      config: Debug
+    archive:
+      config: Release

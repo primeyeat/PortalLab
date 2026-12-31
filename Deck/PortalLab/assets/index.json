@@ -1,0 +1,944 @@
+{
+  "figures": {
+    "4|airhourglasstempesttimer": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|airjugheaddraftydecanter": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|airscreamerstormwarning": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|airsnakecloudycobra": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|airswordcyclonesabre": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|airtoucanbreezybird": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap"
+    },
+    "4|badjuju": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap",
+      "boss": "bad-juju"
+    },
+    "4|blastertron": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap",
+      "boss": "blaster-tron"
+    },
+    "4|bombshell": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap",
+      "boss": "bomb-shell"
+    },
+    "4|bonechompy": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap",
+      "boss": "bone-chompy"
+    },
+    "4|brawlandchain": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "brawl-and-chain"
+    },
+    "4|brawlrus": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "brawlrus"
+    },
+    "4|broccoliguy": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "broccoli-guy"
+    },
+    "4|bruisercruiser": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "bruiser-cruiser"
+    },
+    "4|buzzerbeak": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap",
+      "boss": "buzzer-beak"
+    },
+    "4|chefpepperjackdoomraider": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap",
+      "boss": "chef-pepper-jack"
+    },
+    "4|chillbill": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "chill-bill"
+    },
+    "4|chompchest": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap",
+      "boss": "chomp-chest"
+    },
+    "4|chompy": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "chompy"
+    },
+    "4|chompymagedoomraider": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "chompy-mage"
+    },
+    "4|crosscrow": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "cross-crow"
+    },
+    "4|cuckooclocker": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "cuckoo-clocker"
+    },
+    "4|darkhandstandghastlygrimace": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap"
+    },
+    "4|darkspidershadowspider": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap"
+    },
+    "4|darksworddarkdagger": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap"
+    },
+    "4|drkrankcasedoomraider": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "dr-krankcase"
+    },
+    "4|dreamcatcherdoomraider": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap",
+      "boss": "dreamcatcher"
+    },
+    "4|earthhammerslaghammer": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|earthhandstandrubbletrouble": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|earthhourglassdustoftime": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|earthorbbandedboulder": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|earthtotemspinningsandstorm": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|earthtoucanrockhawk": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|easterbunnyearthtrap": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap"
+    },
+    "4|eyefive": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap",
+      "boss": "eye-five"
+    },
+    "4|eyescream": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap",
+      "boss": "eye-scream"
+    },
+    "4|firecaptainshatsparkspear": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|firescepterfireflower": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|firescreamerscorchingstopper": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|firetorcheternalflame": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|firetotemsearingspinner": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|fireyawnblazingbelch": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap"
+    },
+    "4|fisticuffs": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap",
+      "boss": "fisticuffs"
+    },
+    "4|goldenqueendoomraider": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap",
+      "boss": "golden-queen"
+    },
+    "4|graveclobber": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap",
+      "boss": "grave-clobber"
+    },
+    "4|grinnade": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap",
+      "boss": "grinnade"
+    },
+    "4|gulperdoomraider": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "gulper"
+    },
+    "4|hoodsickle": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap",
+      "boss": "hood-sickle"
+    },
+    "4|kaosdoomraider": {
+      "art": "trap",
+      "element": "Kaos",
+      "mode": "trap",
+      "boss": "kaos"
+    },
+    "4|kaostrap": {
+      "art": "trap",
+      "element": "Kaos",
+      "mode": "trap"
+    },
+    "4|krankenstein": {
+      "art": "trap",
+      "element": "Air",
+      "mode": "trap",
+      "boss": "krankenstein"
+    },
+    "4|legendaryfloodflaskwaterjughead": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|legendaryspectralskullundeadskull": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|legendaryspiritsphereundeadorb": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|lifehammerweedwhacker": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lifesnakeseedserpent": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lifeswordjadeblade": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lifetorchemeraldenergy": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lifetoucanoakeagle": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lifeyawnshrubshrieker": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap"
+    },
+    "4|lightowlheavenlyhawk": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap"
+    },
+    "4|lightrocketshiningship": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap"
+    },
+    "4|lightyawnbeamscream": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap"
+    },
+    "4|lobgoblin": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap",
+      "boss": "lob-goblin"
+    },
+    "4|luminousdoomraider": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap",
+      "boss": "luminous"
+    },
+    "4|mablobs": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "mab-lobs"
+    },
+    "4|magicaxeaxeofillusion": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|magichourglassarcanehourglass": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|magiclogholderbitersbane": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|magicrocketrunerocket": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|magicskullsorcerousskull": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|magictotemspellslapper": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap"
+    },
+    "4|maskermind": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap",
+      "boss": "masker-mind"
+    },
+    "4|nightshadedoomraider": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap",
+      "boss": "nightshade"
+    },
+    "4|outlawbrawlandchain": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "outlaw-brawl-and-chain"
+    },
+    "4|painyatta": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap",
+      "boss": "pain-yatta"
+    },
+    "4|ragemage": {
+      "art": "trap",
+      "element": "Magic",
+      "mode": "trap",
+      "boss": "rage-mage"
+    },
+    "4|rebellobgoblin": {
+      "art": "trap",
+      "element": "Light",
+      "mode": "trap",
+      "boss": "rebel-lob-goblin"
+    },
+    "4|redhottusslesprout": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap",
+      "boss": "red-hot-tussle-sprout"
+    },
+    "4|riotshieldshredder": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "riot-shield-shredder"
+    },
+    "4|scrapshooter": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap",
+      "boss": "scrap-shooter"
+    },
+    "4|sheepcreep": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "sheep-creep"
+    },
+    "4|shieldshredder": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "shield-shredder"
+    },
+    "4|shrednaught": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "shrednaught"
+    },
+    "4|slobbertrap": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "slobber-trap"
+    },
+    "4|smokescream": {
+      "art": "trap",
+      "element": "Fire",
+      "mode": "trap",
+      "boss": "smoke-scream"
+    },
+    "4|steamedbroccoliguy": {
+      "art": "trap",
+      "element": "Life",
+      "mode": "trap",
+      "boss": "steamed-broccoli-guy"
+    },
+    "4|steampunkshrednaught": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "steampunk-shrednaught"
+    },
+    "4|taekwoncrow": {
+      "art": "trap",
+      "element": "Dark",
+      "mode": "trap",
+      "boss": "tae-kwon-crow"
+    },
+    "4|techangelautomaticangel": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|techflyinghelmetmakersmana": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|techhandgrabbinggadget": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|techhandstandtopsytechy": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|techscepterfactoryflower": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|techtikitechtotem": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap"
+    },
+    "4|threatpack": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap",
+      "boss": "threatpack"
+    },
+    "4|trollingthunder": {
+      "art": "trap",
+      "element": "Tech",
+      "mode": "trap",
+      "boss": "trolling-thunder"
+    },
+    "4|tusslesprout": {
+      "art": "trap",
+      "element": "Earth",
+      "mode": "trap",
+      "boss": "tussle-sprout"
+    },
+    "4|ultimatekaostrapdarkeditionvariant": {
+      "art": "trap",
+      "element": "Kaos",
+      "mode": "trap"
+    },
+    "4|undeadaxehauntedhatchet": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|undeadcaptainshatdreampiercer": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|undeadhandgrimgripper": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|undeadorbspiritsphere": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|undeadskullspectralskull": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|undeadsnakespookysnake": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap"
+    },
+    "4|waterangelsoakingstaff": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|wateraxeaquaaxe": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|waterflyinghelmetfrosthelm": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|waterjugheadfloodflask": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|waterlogholderwetwalter": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|watertikitidaltiki": {
+      "art": "trap",
+      "element": "Water",
+      "mode": "trap"
+    },
+    "4|wolfgangdoomraider": {
+      "art": "trap",
+      "element": "Undead",
+      "mode": "trap",
+      "boss": "wolfgang"
+    }
+  },
+  "bosses": [
+    {
+      "id": "bad-juju",
+      "element": "Air",
+      "name": "Bad Juju",
+      "art": "villain/Bad Juju"
+    },
+    {
+      "id": "blaster-tron",
+      "element": "Light",
+      "name": "Blaster-Tron",
+      "art": "villain/Blaster-Tron"
+    },
+    {
+      "id": "bomb-shell",
+      "element": "Magic",
+      "name": "Bomb Shell",
+      "art": "villain/Bomb Shell"
+    },
+    {
+      "id": "bone-chompy",
+      "element": "Undead",
+      "name": "Bone Chompy",
+      "art": "villain/Bone Chompy"
+    },
+    {
+      "id": "brawl-and-chain",
+      "element": "Water",
+      "name": "Brawl and Chain",
+      "art": "villain/Brawl and Chain"
+    },
+    {
+      "id": "brawlrus",
+      "element": "Tech",
+      "name": "Brawlrus",
+      "art": "villain/Brawlrus"
+    },
+    {
+      "id": "broccoli-guy",
+      "element": "Life",
+      "name": "Broccoli Guy",
+      "art": "villain/Broccoli Guy"
+    },
+    {
+      "id": "bruiser-cruiser",
+      "element": "Tech",
+      "name": "Bruiser Cruiser",
+      "art": "villain/Bruiser Cruiser"
+    },
+    {
+      "id": "buzzer-beak",
+      "element": "Air",
+      "name": "Buzzer Beak",
+      "art": "villain/Buzzer Beak"
+    },
+    {
+      "id": "chef-pepper-jack",
+      "element": "Fire",
+      "name": "Chef Pepper Jack",
+      "art": "villain/Chef Pepper Jack"
+    },
+    {
+      "id": "chill-bill",
+      "element": "Water",
+      "name": "Chill Bill",
+      "art": "villain/Chill Bill"
+    },
+    {
+      "id": "chomp-chest",
+      "element": "Earth",
+      "name": "Chomp Chest",
+      "art": "villain/Chomp Chest"
+    },
+    {
+      "id": "chompy",
+      "element": "Life",
+      "name": "Chompy",
+      "art": "villain/Chompy"
+    },
+    {
+      "id": "chompy-mage",
+      "element": "Life",
+      "name": "Chompy Mage",
+      "art": "villain/Chompy Mage"
+    },
+    {
+      "id": "cross-crow",
+      "element": "Water",
+      "name": "Cross Crow",
+      "art": "villain/Cross Crow"
+    },
+    {
+      "id": "cuckoo-clocker",
+      "element": "Life",
+      "name": "Cuckoo Clocker",
+      "art": "villain/Cuckoo Clocker"
+    },
+    {
+      "id": "dr-krankcase",
+      "element": "Tech",
+      "name": "Dr. Krankcase",
+      "art": "villain/Dr. Krankcase"
+    },
+    {
+      "id": "dreamcatcher",
+      "element": "Air",
+      "name": "Dreamcatcher",
+      "art": "villain/Dreamcatcher"
+    },
+    {
+      "id": "eye-scream",
+      "element": "Dark",
+      "name": "Eye Scream",
+      "art": "villain/Eye Scream"
+    },
+    {
+      "id": "eye-five",
+      "element": "Light",
+      "name": "Eye-Five",
+      "art": "villain/Eye-Five"
+    },
+    {
+      "id": "fisticuffs",
+      "element": "Dark",
+      "name": "Fisticuffs",
+      "art": "villain/Fisticuffs"
+    },
+    {
+      "id": "golden-queen",
+      "element": "Earth",
+      "name": "Golden Queen",
+      "art": "villain/Golden Queen"
+    },
+    {
+      "id": "grave-clobber",
+      "element": "Earth",
+      "name": "Grave Clobber",
+      "art": "villain/Grave Clobber"
+    },
+    {
+      "id": "grinnade",
+      "element": "Fire",
+      "name": "Grinnade",
+      "art": "villain/Grinnade"
+    },
+    {
+      "id": "hood-sickle",
+      "element": "Undead",
+      "name": "Hood Sickle",
+      "art": "villain/Hood Sickle"
+    },
+    {
+      "id": "kaos",
+      "element": "Kaos",
+      "name": "Kaos",
+      "art": "villain/Kaos"
+    },
+    {
+      "id": "krankenstein",
+      "element": "Air",
+      "name": "Krankenstein",
+      "art": "villain/Krankenstein"
+    },
+    {
+      "id": "lob-goblin",
+      "element": "Light",
+      "name": "Lob Goblin",
+      "art": "villain/Lob Goblin"
+    },
+    {
+      "id": "luminous",
+      "element": "Light",
+      "name": "Luminous",
+      "art": "villain/Luminous"
+    },
+    {
+      "id": "mab-lobs",
+      "element": "Tech",
+      "name": "Mab Lobs",
+      "art": "villain/Mab Lobs"
+    },
+    {
+      "id": "masker-mind",
+      "element": "Undead",
+      "name": "Masker Mind",
+      "art": "villain/Masker Mind"
+    },
+    {
+      "id": "nightshade",
+      "element": "Dark",
+      "name": "Nightshade",
+      "art": "villain/Nightshade"
+    },
+    {
+      "id": "outlaw-brawl-and-chain",
+      "element": "Water",
+      "name": "Outlaw Brawl and Chain",
+      "art": "villain/Outlaw Brawl and Chain"
+    },
+    {
+      "id": "pain-yatta",
+      "element": "Magic",
+      "name": "Pain-Yatta",
+      "art": "villain/Pain-Yatta"
+    },
+    {
+      "id": "rage-mage",
+      "element": "Magic",
+      "name": "Rage Mage",
+      "art": "villain/Rage Mage"
+    },
+    {
+      "id": "rebel-lob-goblin",
+      "element": "Light",
+      "name": "Rebel Lob Goblin",
+      "art": "villain/Rebel Lob Goblin"
+    },
+    {
+      "id": "red-hot-tussle-sprout",
+      "element": "Earth",
+      "name": "Red Hot Tussle Sprout",
+      "art": "villain/Red Hot Tussle Sprout"
+    },
+    {
+      "id": "riot-shield-shredder",
+      "element": "Life",
+      "name": "Riot Shield Shredder",
+      "art": "villain/Riot Shield Shredder"
+    },
+    {
+      "id": "scrap-shooter",
+      "element": "Fire",
+      "name": "Scrap Shooter",
+      "art": "villain/Scrap Shooter"
+    },
+    {
+      "id": "sheep-creep",
+      "element": "Life",
+      "name": "Sheep Creep",
+      "art": "villain/Sheep Creep"
+    },
+    {
+      "id": "shield-shredder",
+      "element": "Life",
+      "name": "Shield Shredder",
+      "art": "villain/Shield Shredder"
+    },
+    {
+      "id": "shrednaught",
+      "element": "Tech",
+      "name": "Shrednaught",
+      "art": "villain/Shrednaught"
+    },
+    {
+      "id": "slobber-trap",
+      "element": "Water",
+      "name": "Slobber Trap",
+      "art": "villain/Slobber Trap"
+    },
+    {
+      "id": "smoke-scream",
+      "element": "Fire",
+      "name": "Smoke Scream",
+      "art": "villain/Smoke Scream"
+    },
+    {
+      "id": "steamed-broccoli-guy",
+      "element": "Life",
+      "name": "Steamed Broccoli Guy",
+      "art": "villain/Steamed Broccoli Guy"
+    },
+    {
+      "id": "steampunk-shrednaught",
+      "element": "Tech",
+      "name": "Steampunk Shrednaught",
+      "art": "villain/Steampunk Shrednaught"
+    },
+    {
+      "id": "tae-kwon-crow",
+      "element": "Dark",
+      "name": "Tae Kwon Crow",
+      "art": "villain/Tae Kwon Crow"
+    },
+    {
+      "id": "gulper",
+      "element": "Water",
+      "name": "The Gulper",
+      "art": "villain/The Gulper"
+    },
+    {
+      "id": "threatpack",
+      "element": "Water",
+      "name": "Threatpack",
+      "art": "villain/Threatpack"
+    },
+    {
+      "id": "trolling-thunder",
+      "element": "Tech",
+      "name": "Trolling Thunder",
+      "art": "villain/Trolling Thunder"
+    },
+    {
+      "id": "tussle-sprout",
+      "element": "Earth",
+      "name": "Tussle Sprout",
+      "art": "villain/Tussle Sprout"
+    },
+    {
+      "id": "wolfgang",
+      "element": "Undead",
+      "name": "Wolfgang",
+      "art": "villain/Wolfgang"
+    }
+  ],
+  "badges": {
+    "air": "element/Air",
+    "dark": "element/Dark",
+    "earth": "element/Earth",
+    "fire": "element/Fire",
+    "kaos": "element/Kaos",
+    "life": "element/Life",
+    "light": "element/Light",
+    "magic": "element/Magic",
+    "tech": "element/Tech",
+    "undead": "element/Undead",
+    "unknown": "element/Unknown",
+    "water": "element/Water"
+  }
+}

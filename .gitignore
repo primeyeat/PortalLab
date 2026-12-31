@@ -1,0 +1,64 @@
+# Keep user data and working profiles local.
+[Dd]umps/
+[Pp]rogress/
+History/
+Backups/
+Private Library/
+Art/
+*.dump
+*.dmp
+*.nfc
+*.sky
+*.bin
+*.plvault
+*.sfo
+*.pkg
+*.zip
+*.ipa
+*.elf
+*.webp
+*.jpg
+*.jpeg
+*.png
+!iPhone/Phone/Assets.xcassets/AppIcon.appiconset/Icon.png
+tiles.dat
+tiles.json
+# Keys, pairing state, local Xcode settings and logs.
+*.p8
+*.p12
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+xcuserdata/
+*.xcconfig
+.xcode.env*
+.env*
+*.log
+Last-session.txt
+# Generated files.
+.DS_Store
+build/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.zig-cache/
+DerivedData/
+*.app/
+*.xcarchive/
+*.xcresult/
+/Deck/PortalLab/bin/
+/Deck/PortalLab/USB.sha256
+# Public, synthetic previews only.
+!docs/deck.png
+!docs/iphone.png
+*.previous
+Trap-labels.json
+Favorites.json
+*.crt
+*.pair
+*.pfx
+*.der
